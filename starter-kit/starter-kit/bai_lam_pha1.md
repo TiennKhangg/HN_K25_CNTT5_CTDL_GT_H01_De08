@@ -3,7 +3,7 @@
 - **Mã đề:** 08
 - **Họ tên:** Ngô Tiến Khang
 - **Lớp:** CNTT5
-- **Link repository:**
+- **Link repository:** https://github.com/TiennKhangg/HN_K25_CNTT5_CTDL_GT_H01_De08
 - **Hệ điều hành (Windows/macOS):** Windows
 - **Phiên bản Python (gõ `python --version`):**Python 3.14.5
 
